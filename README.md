@@ -9,14 +9,14 @@ Based in Miami Beach. I co-founded JBAB Holdings with [Ari Bradshaw](https://git
 ### Right now
 
 <!-- NOW:START -->
-- **[Big Spoon Bakery](https://joebasrawi.dev/projects/big-spoon)** · Live · <sub>2 days ago</sub>
+- **[Big Spoon Bakery](https://joebasrawi.dev/projects/big-spoon)** · Live · <sub>3 days ago</sub>
 - 🔒 Secret project #6670 · In the works · <sub>yesterday</sub>
-- 🔒 Secret project #1156 · In the works · <sub>6 days ago</sub>
-- **[Resonant](https://joebasrawi.dev/projects/resonant)** · Building · <sub>9 days ago</sub>
-- **[OneProfileID](https://joebasrawi.dev/projects/opid)** · Live · <sub>5 days ago</sub>
-- **[Flow for iPhone](https://joebasrawi.dev/projects/flow-ios)** · Beta · <sub>10 days ago</sub>
-- **[Flow](https://joebasrawi.dev/projects/flow)** · Building · <sub>9 days ago</sub>
-- 🔒 Secret project #4044 · In the works · <sub>8 days ago</sub>
+- 🔒 Secret project #1156 · In the works · <sub>7 days ago</sub>
+- **[Resonant](https://joebasrawi.dev/projects/resonant)** · Building · <sub>10 days ago</sub>
+- **[OneProfileID](https://joebasrawi.dev/projects/opid)** · Live · <sub>6 days ago</sub>
+- **[Flow for iPhone](https://joebasrawi.dev/projects/flow-ios)** · Beta · <sub>11 days ago</sub>
+- **[Flow](https://joebasrawi.dev/projects/flow)** · Building · <sub>10 days ago</sub>
+- 🔒 Secret project #3810 · In the works · <sub>yesterday</sub>
 <!-- NOW:END -->
 
 <sub>Updated daily from [my Now page](https://joebasrawi.dev/now). Secret means it isn't mine to announce yet.</sub>
