@@ -9,14 +9,14 @@ Based in Miami Beach. I co-founded JBAB Holdings with [Ari Bradshaw](https://git
 ### Right now
 
 <!-- NOW:START -->
-- 🔒 Secret project #3810 · In the works · <sub>3 days ago</sub>
-- **[Campaign Baby](https://joebasrawi.dev/projects/campaign-baby)** · Live · <sub>3 days ago</sub>
-- 🔒 Secret project #6670 · In the works · <sub>4 days ago</sub>
-- **[Big Spoon Bakery](https://joebasrawi.dev/projects/big-spoon)** · Live · <sub>6 days ago</sub>
-- 🔒 Secret project #1156 · In the works · <sub>10 days ago</sub>
-- **[OneProfileID](https://joebasrawi.dev/projects/opid)** · Live · <sub>3 days ago</sub>
-- 🔒 Secret project #4044 · In the works · <sub>12 days ago</sub>
-- 🔒 Secret project #1417 · In the works · <sub>11 days ago</sub>
+- 🔒 Secret project #3810 · In the works · <sub>4 days ago</sub>
+- **[Campaign Baby](https://joebasrawi.dev/projects/campaign-baby)** · Live · <sub>4 days ago</sub>
+- 🔒 Secret project #6670 · In the works · <sub>5 days ago</sub>
+- **[Big Spoon Bakery](https://joebasrawi.dev/projects/big-spoon)** · Live · <sub>7 days ago</sub>
+- 🔒 Secret project #4620 · In the works · <sub>yesterday</sub>
+- 🔒 Secret project #3818 · In the works · <sub>yesterday</sub>
+- **[OneProfileID](https://joebasrawi.dev/projects/opid)** · Live · <sub>4 days ago</sub>
+- 🔒 Secret project #1156 · In the works · <sub>11 days ago</sub>
 <!-- NOW:END -->
 
 <sub>Updated daily from [my Now page](https://joebasrawi.dev/now). Secret means it isn't mine to announce yet.</sub>
