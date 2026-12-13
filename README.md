@@ -9,14 +9,14 @@ Based in Miami Beach. I co-founded JBAB Holdings with [Ari Bradshaw](https://git
 ### Right now
 
 <!-- NOW:START -->
-- 🔒 Secret project #3810 · In the works · <sub>8 days ago</sub>
-- **[Campaign Baby](https://joebasrawi.dev/projects/campaign-baby)** · Live · <sub>3 days ago</sub>
+- 🔒 Secret project #3810 · In the works · <sub>yesterday</sub>
+- **[Campaign Baby](https://joebasrawi.dev/projects/campaign-baby)** · Live · <sub>yesterday</sub>
 - **[Big Spoon Bakery](https://joebasrawi.dev/projects/big-spoon)** · Live · <sub>yesterday</sub>
-- 🔒 Secret project #6670 · In the works · <sub>9 days ago</sub>
 - 🔒 Secret project #4620 · In the works · <sub>2 days ago</sub>
+- 🔒 Secret project #6670 · In the works · <sub>9 days ago</sub>
+- **[AuditBaby](https://joebasrawi.dev/projects/auditbaby)** · Building · <sub>today</sub>
 - 🔒 Secret project #3818 · In the works · <sub>5 days ago</sub>
 - **[OneProfileID](https://joebasrawi.dev/projects/opid)** · Live · <sub>8 days ago</sub>
-- **[Resonant](https://joebasrawi.dev/projects/resonant)** · Building · <sub>a while ago</sub>
 <!-- NOW:END -->
 
 <sub>Updated daily from [my Now page](https://joebasrawi.dev/now). Secret means it isn't mine to announce yet.</sub>
@@ -45,11 +45,11 @@ Based in Miami Beach. I co-founded JBAB Holdings with [Ari Bradshaw](https://git
 ### Latest from the dev log
 
 <!-- DEVLOG:START -->
+- [Figuring out which voter sent that email](https://joebasrawi.dev/log/2026-12-04-campaign-baby-email-history/) <sub>Dec 4, 2026</sub>
+- [Face ID worked everywhere except in the app](https://joebasrawi.dev/log/2026-11-24-campaign-baby-face-id/) <sub>Nov 24, 2026</sub>
 - [Closing the small holes in Flow's server](https://joebasrawi.dev/log/2026-11-23-flow-hardening/) <sub>Nov 23, 2026</sub>
 - [The board flickered, so I deleted a pager](https://joebasrawi.dev/log/2026-11-23-flow-ios-board-flicker/) <sub>Nov 23, 2026</sub>
 - [Nine TestFlight builds in one day](https://joebasrawi.dev/log/2026-11-23-opid-nine-builds/) <sub>Nov 23, 2026</sub>
-- [Resonant, back from a folder of unsaved work](https://joebasrawi.dev/log/2026-11-23-resonant-restart/) <sub>Nov 23, 2026</sub>
-- [Flow on my phone in two days](https://joebasrawi.dev/log/2026-11-22-flow-iphone-two-days/) <sub>Nov 22, 2026</sub>
 <!-- DEVLOG:END -->
 
 [More at joebasrawi.dev/log](https://joebasrawi.dev/log)
