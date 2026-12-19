@@ -9,14 +9,14 @@ Based in Miami Beach. I co-founded JBAB Holdings with [Ari Bradshaw](https://git
 ### Right now
 
 <!-- NOW:START -->
-- 🔒 Secret project #1156 · In the works · <sub>today</sub>
-- 🔒 Secret project #6670 · In the works · <sub>yesterday</sub>
-- **[Campaign Baby](https://joebasrawi.dev/projects/campaign-baby)** · Live · <sub>yesterday</sub>
-- **[Big Spoon Bakery](https://joebasrawi.dev/projects/big-spoon)** · Live · <sub>yesterday</sub>
-- 🔒 Secret project #8978 · In the works · <sub>3 days ago</sub>
-- **[Hegemon](https://joebasrawi.dev/projects/hegemon)** · Beta · <sub>3 days ago</sub>
-- 🔒 Secret project #3417 · In the works · <sub>5 days ago</sub>
-- **[AuditBaby](https://joebasrawi.dev/projects/auditbaby)** · Building · <sub>5 days ago</sub>
+- 🔒 Secret project #1156 · In the works · <sub>yesterday</sub>
+- 🔒 Secret project #6670 · In the works · <sub>2 days ago</sub>
+- **[Campaign Baby](https://joebasrawi.dev/projects/campaign-baby)** · Live · <sub>2 days ago</sub>
+- **[Big Spoon Bakery](https://joebasrawi.dev/projects/big-spoon)** · Live · <sub>2 days ago</sub>
+- 🔒 Secret project #8978 · In the works · <sub>4 days ago</sub>
+- **[Hegemon](https://joebasrawi.dev/projects/hegemon)** · Beta · <sub>4 days ago</sub>
+- 🔒 Secret project #3417 · In the works · <sub>6 days ago</sub>
+- **[AuditBaby](https://joebasrawi.dev/projects/auditbaby)** · Building · <sub>6 days ago</sub>
 <!-- NOW:END -->
 
 <sub>Updated daily from [my Now page](https://joebasrawi.dev/now). Secret means it isn't mine to announce yet.</sub>
